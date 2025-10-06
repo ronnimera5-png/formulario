@@ -1,0 +1,45 @@
+<html>
+<head>
+    <title>Formulario Basico</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">  <!-- Vinculamos el archivo de CSS -->
+</head>
+<body>
+
+    <!-- Titulo del formulario en la parte superior -->
+    <h2>Formulario de Ingreso de Datos</h2>
+    
+    <!-- El formulario con el id "dataForm" -->
+    <form id="dataForm" onsubmit="return validateForm()">
+        
+        <!-- Campo para el nombre -->
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre">
+
+        <!-- Campo para el apellido -->
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido">
+
+        <!-- Campo para la edad -->
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad">
+
+        <!-- Campo para el telefono -->
+        <label for="telefono">Telefono:</label>
+        <input type="text" id="telefono" name="telefono">
+
+        <!-- Campo para la cedula -->
+        <label for="cedula">Cedula:</label>
+        <input type="text" id="cedula" name="cedula">
+
+        <!-- Campo para el correo electronico -->
+        <label for="email">Correo Electronico:</label>
+        <input type="email" id="email" name="email">
+
+        <!-- Boton para enviar el formulario -->
+        <button type="submit">Enviar</button>
+    </form>
+
+    <script src="script.js"></script>  <!-- Vinculamos el archivo de JavaScript -->
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+/* Estilo general del cuerpo de la página */
+body {
+    font-family: 'Arial', sans-serif; /* Fuente del texto */
+    background-color: #e0f7fa; /* Fondo suave azul claro */
+    padding: 40px; /* Espaciado alrededor */
+    margin: 0;
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center;
+    height: 100vh; /* Centrado vertical */
+}
+
+/* Título del formulario */
+h2 {
+    font-size: 1.8em;
+    color: #00796b; /* Color verde oscuro */
+    margin-bottom: 20px; /* Espacio entre el título y el formulario */
+    text-align: center;
+}
+
+/* Estilo para el formulario */
+form {
+    background-color: #ffffff; /* Fondo blanco para el formulario */
+    padding: 30px; /* Espaciado dentro del formulario */
+    border-radius: 12px; /* Bordes redondeados */
+    width: 100%;
+    max-width: 400px; /* Máxima anchura */
+    margin: 0 auto; /* Centrado del formulario */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Estilo para las etiquetas y los campos de entrada */
+label {
+    font-size: 1.1em;
+    color: #00796b; /* Azul oscuro para las etiquetas */
+    margin-top: 15px;
+    display: block;
+}
+
+/* Estilo para los campos de entrada */
+input[type="text"], input[type="email"], input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #00796b; /* Borde verde para los campos */
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+/* Efecto cuando se hace foco en los campos */
+input[type="text"]:focus, input[type="email"]:focus, input[type="number"]:focus {
+    border-color: #004d40; /* Borde verde más oscuro al hacer foco */
+    outline: none;
+}
+
+/* Estilo para el botón de envío */
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #00796b; /* Azul verde para el botón */
+    color: white;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Efecto cuando el botón es presionado */
+button:hover {
+    background-color: #004d40; /* Cambio de color al pasar el ratón */
+}
